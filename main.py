@@ -1,3 +1,4 @@
+import utils.session
 from bank import Bank
 from savings_account import SavingsAccount
 from current_account import CurrentAccount
